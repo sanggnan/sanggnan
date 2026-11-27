@@ -27,6 +27,6 @@ Currently seeking internship opportunities in AI, machine learning, and software
 
 ## Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-A8B5D6?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/sangheethaa-gnanaprakash-5b66b7219)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-A8B5D6?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sangheethaa-gnanaprakash-5b66b7219/)
 [![Resume](https://img.shields.io/badge/Resume-D8A7B1?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1VKkYgkI6JrcTdtjIMAPO4_ilVDOz6vtg/view?usp=sharing)
 [![Email](https://img.shields.io/badge/Email-A8BFA3?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanggnan@umich.edu)
