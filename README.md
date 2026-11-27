@@ -25,7 +25,18 @@ within three weeks.
 - Password: `fW4r-mRDP-s7s5`
 
 ### Lectura | AI-Powered Learning Assistant
-Collaborated on an educational tool that uses artificial intelligence and computer vision to enhance the learning experience through facial recognition, content summarization, and practice question generation.
+
+Collaborated on an AI-powered educational platform
+that uses computer vision and generative AI to
+enhance student engagement and learning.
+
+- Student engagement and question pattern analysis
+- Synthetic data generation for development and testing
+- AI-powered lecture summaries and contextual assistance
+- Product development and project presentation
+
+[![View Project](https://img.shields.io/badge/View_Project-A8B5D6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sanggnan/Lectura)
+[![Watch Demo](https://img.shields.io/badge/Watch_Demo-D8A7B1?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/_z5nZgy5u44)
 
 ## Technical Skills
 
