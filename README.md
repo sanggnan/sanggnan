@@ -4,8 +4,25 @@ I'm a Computer Science and Psychology student at the University of Michigan inte
 
 ## Featured Projects
 
-### Beztak | AI-Powered HR Assistant
-Led a team of four developers to build an AI-powered platform that streamlines employee support through an intelligent chatbot, help desk ticket management, and automated reporting.
+### Beztak | AI-Powered Employee Support Platform
+
+Led a team of four developers to design and deliver
+an AI-powered employee support platform for Beztak
+within three weeks.
+
+- AI chatbot for employee inquiries
+- Help desk with Zoho ticketing integration
+- Automated reports to improve internal documentation
+- Client communication and technical project leadership
+
+[![View Project](https://img.shields.io/badge/View_Project-A8B5D6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ross-Business-Tech/Beztak-Project-1/tree/development)
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-A8BFA3?style=for-the-badge&logo=render&logoColor=white)](https://beztak-project-1.onrender.com)
+
+**Demo Login**
+
+- Email: `dana.whitfield@beztak.example`
+- Password: `fW4r-mRDP-s7s5`
 
 ### Lectura | AI-Powered Learning Assistant
 Collaborated on an educational tool that uses artificial intelligence and computer vision to enhance the learning experience through facial recognition, content summarization, and practice question generation.
