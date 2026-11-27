@@ -36,6 +36,7 @@ enhance student engagement and learning.
 - Product development and project presentation
 
 [![View Project](https://img.shields.io/badge/View_Project-A8B5D6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sanggnan/Lectura)
+
 [![Watch Demo](https://img.shields.io/badge/Watch_Demo-D8A7B1?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/_z5nZgy5u44)
 
 ## Technical Skills
